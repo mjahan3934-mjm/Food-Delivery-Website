@@ -1,0 +1,32 @@
+:root{--bg:#f3f7f4;--card:#fff;--ink:#10342b;--red:#c92f3c;--gold:#f6b81f;--line:#d3e0d8}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'Baloo Da 2',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:6px 14px}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--gold)}
+.primary,.on{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
+header{position:sticky;top:0;z-index:5;background:var(--ink);display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 4vw}
+header h1{color:var(--gold);margin-right:auto;font-size:1.6rem}
+main{max-width:960px;margin:auto;padding:24px 4vw 60px}
+h2{font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.2;margin-bottom:14px}
+h3{margin:22px 0 10px;scroll-margin-top:130px}
+input:not([type=radio]):not([type=checkbox]),select{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.sticky{position:sticky;top:64px;background:var(--bg);padding:8px 0;z-index:2}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card,.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:8px;text-align:left}
+.panel{margin-bottom:14px}
+.icon{font-size:3.5rem;background:#fdf0cc;border-radius:12px;text-align:center}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.overlay{position:fixed;inset:0;background:#10342baa;z-index:10;display:grid;place-items:center;padding:14px}
+.modal{width:min(440px,100%);max-height:92vh;overflow:auto;margin:0}
+.drawer{position:fixed;inset:0 0 0 auto;width:min(390px,100%);overflow:auto;align-content:start;border-radius:0;margin:0}
+.check{display:flex;gap:8px;align-items:center}
+.stages{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;list-style:none;padding:0;font-size:.85rem;text-align:center}
+.stages li{border-top:8px solid var(--line);padding-top:4px}
+.stages li.done{border-color:var(--red);font-weight:600}
+.error{color:#a11;font-size:.9rem}
+.icon{height:150px;display:grid;place-items:center;position:relative;overflow:hidden}
+.icon img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
